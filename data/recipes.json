@@ -1,0 +1,56 @@
+[
+  {
+    "id": "1",
+    "name": "Pizza",
+    "cuisine": "Italian",
+    "difficulty": "medium",
+    "cookingTime": 40,
+    "createdAt": "2026-12-20T10:00:00.000Z",
+    "updatedAt": "2026-12-20T10:00:00.000Z"
+  },
+  {
+    "id": "2",
+    "name": "Sushi",
+    "cuisine": "Japanese",
+    "difficulty": "hard",
+    "cookingTime": 60,
+    "createdAt": "2026-12-20T10:00:00.000Z",
+    "updatedAt": "2026-12-20T10:00:00.000Z"
+  },
+  {
+    "id": "3",
+    "name": "Pasta",
+    "cuisine": "Italian",
+    "difficulty": "easy",
+    "cookingTime": 20,
+    "createdAt": "2026-12-20T10:00:00.000Z",
+    "updatedAt": "2026-12-20T10:00:00.000Z"
+  },
+  {
+    "id": "4",
+    "name": "Borscht",
+    "cuisine": "Ukrainian",
+    "difficulty": "medium",
+    "cookingTime": 90,
+    "createdAt": "2026-12-20T10:00:00.000Z",
+    "updatedAt": "2026-12-20T10:00:00.000Z"
+  },
+  {
+    "id": "5",
+    "name": "Omelette",
+    "cuisine": "French",
+    "difficulty": "easy",
+    "cookingTime": 10,
+    "createdAt": "2026-12-20T10:00:00.000Z",
+    "updatedAt": "2026-12-20T10:00:00.000Z"
+  },
+  {
+    "id": "af0a1608-e537-49e5-9f96-285fee30c0c1",
+    "name": "Borscht",
+    "cuisine": "Ukrainian",
+    "difficulty": "medium",
+    "cookingTime": 90,
+    "createdAt": "2026-12-20T12:29:13.106Z",
+    "updatedAt": "2026-12-20T12:29:13.106Z"
+  }
+]

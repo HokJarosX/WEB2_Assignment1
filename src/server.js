@@ -1,19 +1,36 @@
+
 const http = require('http');
+const router = require('./router');
 
-const server = http.createServer((req, res) => {
+const server = http.createServer(async (req, res) => {
+    const start = Date.now();
 
-    if (req.method === 'GET' && req.url === '/') {
-        res.end('Welcome to Recipes API!');
+    res.on('finish', () => {
+        const duration = Date.now() - start;
+
+        console.log(
+            `[${new Date().toISOString()}] ${req.method} ${req.url} ${res.statusCode} - ${duration}ms`
+        );
+    });
+
+    try {
+        await router(req, res);
+    } catch (error) {
+        console.error(error);
+
+        if (!res.headersSent) {
+            res.writeHead(500, {
+                'Content-Type': 'application/json; charset=utf-8'
+            });
+
+            res.end(JSON.stringify({
+                error: {
+                    status: 500,
+                    message: 'Internal server error'
+                }
+            }));
+        }
     }
-
-    else if (req.method === 'GET' && req.url === '/api/recipes') {
-        res.end('Here are all recipes!');
-    }
-
-    else {
-        res.end('Route not found!');
-    }
-
 });
 
 const PORT = process.env.PORT || 3000;
